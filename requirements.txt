@@ -1,6 +1,7 @@
 streamlit
-numpy
-pillow
-matplotlib
 torch
+torchvision
 segmentation-models-pytorch
+pillow
+numpy
+pandas
